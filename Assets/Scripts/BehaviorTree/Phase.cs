@@ -7,8 +7,8 @@ using Unity.Properties;
 using Core;
 
 [Serializable, GeneratePropertyBag]
-[NodeDescription(name: "idk", story: "IDK", category: "Action", id: "a51f44de0f95d94c17c2db85431aa5cc")]
-public partial class IDK : Action
+[NodeDescription(name: "phase", story: "PHASE", category: "Action", id: "a51f44de0f95d94c17c2db85431aa5cc")]
+public partial class PhaseManager : Action
 {
 	[SerializeReference] public BlackboardVariable<bool> End;
 	[SerializeReference] public BlackboardVariable<GameObject> Agent;

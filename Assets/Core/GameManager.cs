@@ -12,6 +12,7 @@ namespace Core
         public AudioSource sourceJump;
         public AudioSource Shocwave;
         [SerializeField] private Animator animator;
+        [SerializeField] private GameObject endArea;
         [SerializeField] private TextMeshProUGUI txt;
 
         int phase = 0;
@@ -26,6 +27,11 @@ namespace Core
             sourceJump.Play();
 
 		}
+
+        public void AbleEndArean()
+        {
+            endArea.SetActive(true);
+        }
 		public void ShockWave()
 		{
 			sourceJump.Play();
